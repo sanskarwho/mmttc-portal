@@ -58,6 +58,11 @@ if not SECRET_KEY:
 ALLOWED_HOSTS = _env_list('DJANGO_ALLOWED_HOSTS')
 CSRF_TRUSTED_ORIGINS = _env_list('DJANGO_CSRF_TRUSTED_ORIGINS')
 
+# Public base URL of the site, e.g. https://mmttc.example.org. It is written
+# into the QR code on each certificate. If empty, the URL of the request that
+# generated the certificate is used.
+SITE_URL = os.environ.get('DJANGO_SITE_URL', '')
+
 
 # --- Application definition --------------------------------------------------
 

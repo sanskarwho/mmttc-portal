@@ -40,6 +40,11 @@ Built during an internship, covering the full cycle from requirements to working
 ### Prerequisites
 - Python 3.12 or newer
 - [LibreOffice](https://www.libreoffice.org/download/download/). Submitting an application generates its PDF through LibreOffice, so it must be installed.
+- A font that includes Devanagari. The generated forms and certificates contain Hindi text, which shows up as empty boxes if the machine has no such font. On Debian/Ubuntu:
+
+```bash
+sudo apt-get install -y libreoffice-writer libreoffice-impress fonts-noto-core fonts-liberation
+```
 
 ### Setup
 
@@ -69,21 +74,31 @@ The project runs with sensible development defaults. To change them, copy `.env.
 | `DJANGO_ALLOWED_HOSTS` | Comma-separated hostnames | empty |
 | `DJANGO_CSRF_TRUSTED_ORIGINS` | Comma-separated origins, needed behind HTTPS | empty |
 | `LIBREOFFICE_PATH` | Path to `soffice` if it is not on your `PATH` | auto-detected |
+| `DJANGO_SITE_URL` | Public base URL written into certificate QR codes, e.g. `https://mmttc.example.org` | URL of the request |
 
 ## Project structure
 
 ```
 manage.py
-mmttc_portal/        project settings and root URLs
-core/                the single app: models, views, URLs, admin
-  templates_docs/    Word and PowerPoint templates for forms and certificates
+mmttc_portal/          project settings and root URLs
+core/                  the single app
+  models.py
+  urls.py
+  views/               request handling, split by who uses it
+    public.py          home, login, registration, courses, contact, certificate check
+    applicant.py       dashboard, application form, status, certificates
+    staff.py           courses, verification, certificates, reports
+    pages.py           static information pages
+  services/            document, certificate and PDF generation (no request handling)
+  templates_docs/      Word and PowerPoint templates for forms and certificates
   migrations/
 templates/
-  public/            pages visible without logging in
-  applicant/         applicant dashboard, application form, status
-  admin_panel/       staff screens
-  includes/          navbar, footer, messages
-static/              CSS, JavaScript, images
+  public/              pages visible without logging in
+  pages/               text of the information pages
+  applicant/           applicant dashboard, application form, status
+  admin_panel/         staff screens
+  includes/            navbar, footer, messages
+static/                CSS, JavaScript, images
 ```
 
 Uploaded and generated files (application forms, signed forms, certificates, QR codes) are written to `media/`, which is not tracked in git.

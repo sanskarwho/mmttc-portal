@@ -1,0 +1,380 @@
+[
+{
+  "model": "core.course",
+  "pk": 3,
+  "fields": {
+    "title": "19th Faculty Induction Programme",
+    "course_type": "Orientation Courses",
+    "course_code": "OC",
+    "mode": "Online",
+    "start_date": "2026-07-14",
+    "end_date": "2026-08-10",
+    "seat_status": "Vacant",
+    "is_visible": true
+  }
+},
+{
+  "model": "core.course",
+  "pk": 6,
+  "fields": {
+    "title": "20th Faculty Induction Programme",
+    "course_type": "Orientation Courses",
+    "course_code": "OC",
+    "mode": "Offline",
+    "start_date": "2026-11-26",
+    "end_date": "2026-12-23",
+    "seat_status": "Vacant",
+    "is_visible": true
+  }
+},
+{
+  "model": "core.course",
+  "pk": 7,
+  "fields": {
+    "title": "Refresher Course in Education",
+    "course_type": "Refresher Courses",
+    "course_code": "RC-I",
+    "mode": "Online",
+    "start_date": "2026-07-03",
+    "end_date": "2026-07-16",
+    "seat_status": "Vacant",
+    "is_visible": true
+  }
+},
+{
+  "model": "core.course",
+  "pk": 8,
+  "fields": {
+    "title": "Refresher Courses in Botany/ Life Science",
+    "course_type": "Refresher Courses",
+    "course_code": "RC-I",
+    "mode": "Online",
+    "start_date": "2026-08-04",
+    "end_date": "2026-08-17",
+    "seat_status": "Vacant",
+    "is_visible": true
+  }
+},
+{
+  "model": "core.course",
+  "pk": 9,
+  "fields": {
+    "title": "Refresher Course in Geography ",
+    "course_type": "Refresher Courses",
+    "course_code": "RC-I",
+    "mode": "Online",
+    "start_date": "2026-08-18",
+    "end_date": "2026-09-02",
+    "seat_status": "Vacant",
+    "is_visible": true
+  }
+},
+{
+  "model": "core.course",
+  "pk": 10,
+  "fields": {
+    "title": "Refresher Course in Innovation in Research Methodology",
+    "course_type": "Refresher Courses",
+    "course_code": "RC-I",
+    "mode": "Offline",
+    "start_date": "2026-09-08",
+    "end_date": "2026-09-20",
+    "seat_status": "Vacant",
+    "is_visible": true
+  }
+},
+{
+  "model": "core.course",
+  "pk": 11,
+  "fields": {
+    "title": "Refresher Course in Comparative Literature",
+    "course_type": "Refresher Courses",
+    "course_code": "RC-I",
+    "mode": "Offline",
+    "start_date": "2026-10-03",
+    "end_date": "2026-10-17",
+    "seat_status": "Vacant",
+    "is_visible": true
+  }
+},
+{
+  "model": "core.course",
+  "pk": 12,
+  "fields": {
+    "title": "Indian Knowledge System",
+    "course_type": "Short Term Courses",
+    "course_code": "SC",
+    "mode": "Online",
+    "start_date": "2026-05-25",
+    "end_date": "2026-06-01",
+    "seat_status": "Vacant",
+    "is_visible": true
+  }
+},
+{
+  "model": "core.course",
+  "pk": 13,
+  "fields": {
+    "title": "Women Studies",
+    "course_type": "Short Term Courses",
+    "course_code": "SC",
+    "mode": "Online",
+    "start_date": "2026-06-15",
+    "end_date": "2026-06-20",
+    "seat_status": "Vacant",
+    "is_visible": true
+  }
+},
+{
+  "model": "core.course",
+  "pk": 14,
+  "fields": {
+    "title": "Use of Artificial Intelligence",
+    "course_type": "Short Term Courses",
+    "course_code": "SC",
+    "mode": "Offline",
+    "start_date": "2026-08-22",
+    "end_date": "2026-08-31",
+    "seat_status": "Vacant",
+    "is_visible": true
+  }
+},
+{
+  "model": "core.course",
+  "pk": 15,
+  "fields": {
+    "title": "Environmental Studies",
+    "course_type": "Short Term Courses",
+    "course_code": "SC",
+    "mode": "Online",
+    "start_date": "2026-09-14",
+    "end_date": "2026-09-19",
+    "seat_status": "Vacant",
+    "is_visible": true
+  }
+},
+{
+  "model": "core.course",
+  "pk": 16,
+  "fields": {
+    "title": "International Relational and Cultural Diplomacy",
+    "course_type": "Short Term Courses",
+    "course_code": "SC",
+    "mode": "Offline",
+    "start_date": "2027-01-08",
+    "end_date": "2027-01-14",
+    "seat_status": "Vacant",
+    "is_visible": true
+  }
+},
+{
+  "model": "core.course",
+  "pk": 17,
+  "fields": {
+    "title": "May B",
+    "course_type": "NEP",
+    "course_code": "NEP",
+    "mode": "Online",
+    "start_date": "2026-05-18",
+    "end_date": "2026-05-26",
+    "seat_status": "Vacant",
+    "is_visible": true
+  }
+},
+{
+  "model": "core.course",
+  "pk": 18,
+  "fields": {
+    "title": "June A",
+    "course_type": "NEP",
+    "course_code": "NEP",
+    "mode": "Online",
+    "start_date": "2026-06-01",
+    "end_date": "2026-06-09",
+    "seat_status": "Vacant",
+    "is_visible": true
+  }
+},
+{
+  "model": "core.course",
+  "pk": 19,
+  "fields": {
+    "title": "June B",
+    "course_type": "NEP",
+    "course_code": "NEP",
+    "mode": "Online",
+    "start_date": "2026-06-20",
+    "end_date": "2026-05-30",
+    "seat_status": "Vacant",
+    "is_visible": true
+  }
+},
+{
+  "model": "core.course",
+  "pk": 20,
+  "fields": {
+    "title": "July A",
+    "course_type": "NEP",
+    "course_code": "NEP",
+    "mode": "Online",
+    "start_date": "2026-07-03",
+    "end_date": "2026-07-11",
+    "seat_status": "Vacant",
+    "is_visible": true
+  }
+},
+{
+  "model": "core.course",
+  "pk": 21,
+  "fields": {
+    "title": "July B",
+    "course_type": "NEP",
+    "course_code": "NEP",
+    "mode": "Online",
+    "start_date": "2026-07-23",
+    "end_date": "2026-07-31",
+    "seat_status": "Vacant",
+    "is_visible": true
+  }
+},
+{
+  "model": "core.course",
+  "pk": 22,
+  "fields": {
+    "title": "August A",
+    "course_type": "NEP",
+    "course_code": "NEP",
+    "mode": "Online",
+    "start_date": "2026-08-03",
+    "end_date": "2026-08-11",
+    "seat_status": "Vacant",
+    "is_visible": true
+  }
+},
+{
+  "model": "core.course",
+  "pk": 23,
+  "fields": {
+    "title": "August B",
+    "course_type": "NEP",
+    "course_code": "NEP",
+    "mode": "Online",
+    "start_date": "2026-08-20",
+    "end_date": "2026-08-31",
+    "seat_status": "Vacant",
+    "is_visible": true
+  }
+},
+{
+  "model": "core.course",
+  "pk": 24,
+  "fields": {
+    "title": "September A",
+    "course_type": "NEP",
+    "course_code": "NEP",
+    "mode": "Online",
+    "start_date": "2026-09-07",
+    "end_date": "2026-09-15",
+    "seat_status": "Vacant",
+    "is_visible": true
+  }
+},
+{
+  "model": "core.course",
+  "pk": 25,
+  "fields": {
+    "title": "September B",
+    "course_type": "NEP",
+    "course_code": "NEP",
+    "mode": "Online",
+    "start_date": "2026-09-22",
+    "end_date": "2026-09-30",
+    "seat_status": "Vacant",
+    "is_visible": true
+  }
+},
+{
+  "model": "core.course",
+  "pk": 26,
+  "fields": {
+    "title": "October A",
+    "course_type": "NEP",
+    "course_code": "NEP",
+    "mode": "Online",
+    "start_date": "2026-10-05",
+    "end_date": "2026-10-14",
+    "seat_status": "Vacant",
+    "is_visible": true
+  }
+},
+{
+  "model": "core.course",
+  "pk": 27,
+  "fields": {
+    "title": "October B",
+    "course_type": "NEP",
+    "course_code": "NEP",
+    "mode": "Online",
+    "start_date": "2026-10-23",
+    "end_date": "2026-10-31",
+    "seat_status": "Vacant",
+    "is_visible": true
+  }
+},
+{
+  "model": "core.course",
+  "pk": 28,
+  "fields": {
+    "title": "November A",
+    "course_type": "NEP",
+    "course_code": "NEP",
+    "mode": "Online",
+    "start_date": "2026-11-02",
+    "end_date": "2026-11-12",
+    "seat_status": "Vacant",
+    "is_visible": true
+  }
+},
+{
+  "model": "core.course",
+  "pk": 29,
+  "fields": {
+    "title": "November B",
+    "course_type": "NEP",
+    "course_code": "NEP",
+    "mode": "Online",
+    "start_date": "2026-11-18",
+    "end_date": "2026-11-28",
+    "seat_status": "Vacant",
+    "is_visible": true
+  }
+},
+{
+  "model": "core.course",
+  "pk": 30,
+  "fields": {
+    "title": "December A",
+    "course_type": "NEP",
+    "course_code": "NEP",
+    "mode": "Online",
+    "start_date": "2026-12-01",
+    "end_date": "2026-12-09",
+    "seat_status": "Vacant",
+    "is_visible": true
+  }
+},
+{
+  "model": "core.course",
+  "pk": 31,
+  "fields": {
+    "title": "December B",
+    "course_type": "NEP",
+    "course_code": "NEP",
+    "mode": "Online",
+    "start_date": "2026-12-22",
+    "end_date": "2026-12-31",
+    "seat_status": "Vacant",
+    "is_visible": true
+  }
+}
+]
